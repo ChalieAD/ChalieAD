@@ -19,6 +19,16 @@ I'm self-taught. I design the system, break it into agents, and direct AI (mainl
 | 👕 **[ResellRadar](https://resell-radar-app.vercel.app)** | Reselling intelligence for Vinted: a data pipeline plus a live website with an AI chatbot. *(Live site; code kept private because it holds marketplace data.)* |
 | 🎬 **DYK** | A 10-agent pipeline that turns a topic into finished short-form videos end to end, hands off. *(Private.)* |
 
+### Open-source contributions
+
+Public pull requests to other people’s repositories
+
+<!-- pr-stats:start -->
+[1 submitted](https://github.com/search?q=is%3Apr%20is%3Apublic%20author%3AChalieAD%20-user%3AChalieAD&type=pullrequests) · [0 merged](https://github.com/search?q=is%3Apr%20is%3Apublic%20author%3AChalieAD%20-user%3AChalieAD%20is%3Amerged&type=pullrequests) · [1 open](https://github.com/search?q=is%3Apr%20is%3Apublic%20author%3AChalieAD%20-user%3AChalieAD%20is%3Aopen&type=pullrequests)
+<!-- pr-stats:end -->
+
+**[DevData-01 · DuckDB quickstart](https://github.com/VedrajSingh21/devdata-01-synthetic-saas-dataset/pull/4)** — An AI-assisted guide to querying 19,800 synthetic records across six CSV files. The examples check ticket ownership, count active users and separate paid invoices from outstanding amounts.
+
 ### Tools I work with
 
 Claude Code · Claude / GPT / Gemini / LLaMA (Groq) · Python & TypeScript (AI-assisted) · Next.js · Supabase · Vercel · GitHub Actions · SEO / SEM
