@@ -24,7 +24,7 @@ I'm self-taught. I design the system, break it into agents, and direct AI (mainl
 Public pull requests to other people’s repositories
 
 <!-- pr-stats:start -->
-[1 submitted](https://github.com/search?q=is%3Apr%20is%3Apublic%20author%3AChalieAD%20-user%3AChalieAD&type=pullrequests) · [0 merged](https://github.com/search?q=is%3Apr%20is%3Apublic%20author%3AChalieAD%20-user%3AChalieAD%20is%3Amerged&type=pullrequests) · [1 open](https://github.com/search?q=is%3Apr%20is%3Apublic%20author%3AChalieAD%20-user%3AChalieAD%20is%3Aopen&type=pullrequests)
+[1 submitted](https://github.com/search?q=is%3Apr%20is%3Apublic%20author%3AChalieAD%20-user%3AChalieAD&type=pullrequests) · [1 merged](https://github.com/search?q=is%3Apr%20is%3Apublic%20author%3AChalieAD%20-user%3AChalieAD%20is%3Amerged&type=pullrequests) · [0 open](https://github.com/search?q=is%3Apr%20is%3Apublic%20author%3AChalieAD%20-user%3AChalieAD%20is%3Aopen&type=pullrequests)
 <!-- pr-stats:end -->
 
 **[DevData-01 · DuckDB quickstart](https://github.com/VedrajSingh21/devdata-01-synthetic-saas-dataset/pull/4)** — An AI-assisted guide to querying 19,800 synthetic records across six CSV files. The examples check ticket ownership, count active users and separate paid invoices from outstanding amounts.
